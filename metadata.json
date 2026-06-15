@@ -1,0 +1,10 @@
+{
+  "name": "SastaTour - Reliable Vehicle Rentals",
+  "description": "A comprehensive transport rental platform for Indian customers, connecting users with transporters for cars, SUVs, and tempo travellers with real-time quotes and return-trip optimization.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
